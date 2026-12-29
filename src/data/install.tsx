@@ -12,7 +12,7 @@ export const installHosts: InstallHost[] = [
       {
         id: 'codex-marketplace',
         text: '1. Add the marketplace',
-        command: 'codex plugin marketplace add CarlosHenriqr/my-skills',
+        command: 'codex plugin marketplace add CarlosHenriqr/cstack',
         copyLabel: 'Copy the Codex marketplace command',
       },
       {
@@ -35,7 +35,7 @@ export const installHosts: InstallHost[] = [
       {
         id: 'claude-marketplace',
         text: '1. Add the marketplace',
-        command: '/plugin marketplace add CarlosHenriqr/my-skills',
+        command: '/plugin marketplace add CarlosHenriqr/cstack',
         copyLabel: 'Copy the Claude Code marketplace command',
       },
       {

@@ -5,6 +5,7 @@ const LINKS = [
   { href: '#playbooks', label: 'Playbooks' },
   { href: '#principles', label: 'Principles' },
   { href: '#install', label: 'Install' },
+  { href: 'https://github.com/CarlosHenriqr/cstack', label: 'GitHub' },
 ];
 
 export function Nav() {
