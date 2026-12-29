@@ -1,0 +1,14 @@
+body { margin: 0; background: #0a0b0c; }
+
+/* accent: routes, evidence, focus and link hover only */
+.page { --route: #9cc3e0; }
+
+/* The prototype sets the catalog's closing line and the "fit" spacing inline;
+   they live here instead. */
+.closing { padding-top: 28px; max-width: 68ch; }
+.page .band.joined { padding-top: 0; }
+
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+
+/* version badge without WebGL2, same size as the metal one */
+.version-plain { display: flex; align-items: center; height: 30px; padding-inline: 16px; border-radius: 999px; background: #fff; color: #323232; font-size: 14.67px; font-weight: 600; white-space: nowrap; }
